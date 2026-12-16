@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rushikesh Patil portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of an AI engineering student: agentic AI, RAG and AI testing projects with Why, What and How for each, measured results as bars, experience timeline, skills and contact. Dark one-page site with orange accents, like a developer portfolio or online resume.">
+<meta name="description" content="Rushikesh Patil – AI engineering student (M.Sc. BI and Data Science, ISM Dortmund). LLM agents, RAG and AI testing projects with measured results.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#141517;--panel:#1c1d20;--line:#2c2e33;--ink:#e9eaec;--mute:#a4a7ad;--acc:#ff4f00;--acc2:#ff8a4c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:600}
+h2{font-size:clamp(30px,4vw,44px)}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font-weight:500;background:var(--panel)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:hover{border-color:var(--acc2)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(20,21,23,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font-weight:700;font-size:20px;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--acc)}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--mute);padding:10px 10px;border-radius:8px;font-size:15px}
+.links a:hover{color:var(--ink)}
+@media(max-width:760px){.links{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top">RP<span>.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <a class="btn main" href="#contact">Let's connect</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:calc(100svh - 64px)}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid #5a3220;background:#2a1a12;color:#ffc7a8}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px rgba(255,79,0,.18)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);letter-spacing:-.035em;margin:22px 0 16px;line-height:1.02}
+.hero p.sub{font-size:clamp(17px,1.6vw,20px);color:#c9cbd0;max-width:34em;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;color:var(--mute);font-size:14px}
+.facts b{color:var(--ink);font-weight:500}
+.fig{background:radial-gradient(120% 90% at 80% 0%,#2a1d16 0%,#18191c 55%);border:1px solid var(--line);border-radius:22px;padding:clamp(14px,2vw,24px)}
+.fig svg{width:100%;height:auto;display:block}
+.fig p{margin:10px 4px 0;color:var(--mute);font-size:13px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:0}}
+</style>
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <span class="pill"><i></i>Open to AI/ML internships in Germany from January 2027</span>
+    <h1>Hi, I'm Rushikesh Patil</h1>
+    <p class="sub">I build LLM agents, RAG systems and the tests that keep them safe. Every project comes with a baseline, measured results and tests in CI.</p>
+    <div class="cta">
+      <a class="btn main" href="#projects">View my projects →</a>
+      <a class="btn" href="https://github.com/rushipatil1318-boop">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/rushikesh-patil-3b837a230">LinkedIn</a>
+    </div>
+    <div class="facts"><span><b>M.Sc.</b> BI and Data Science, ISM Dortmund</span><span><b>Based in</b> Dortmund, Germany</span><span><b>Work permit:</b> German residence permit, no visa sponsorship needed</span></div>
+  </div>
+  <figure class="fig" style="margin:0">
+    <svg viewBox="0 0 520 430" role="img" aria-label="How my agents work: a request goes to an LLM planner, a policy guard checks every tool call, tools run through MCP, risky actions wait for human approval, and everything is evaluated in CI">
+      <defs>
+        <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c31"/><stop offset="1" stop-color="#1f2024"/></linearGradient>
+        <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a33"/><stop offset="1" stop-color="#ff4f00"/></linearGradient>
+      </defs>
+      <g fill="none" stroke="#3a3c42" stroke-width="1"><path d="M0 60H520M0 140H520M0 220H520M0 300H520M0 380H520"/><path d="M80 0V430M200 0V430M320 0V430M440 0V430" opacity=".5"/></g>
+      <path d="M130 70 C 250 70, 250 150, 330 150 M330 178 C 250 178, 250 238, 190 238 M190 266 C 250 266, 260 318, 330 318" fill="none" stroke="url(#hot)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/>
+      <g font-family="Geist,system-ui,sans-serif">
+        <g transform="translate(24 40)"><rect x="4" y="6" width="190" height="60" rx="14" fill="#0e0f11" opacity=".6"/><rect width="190" height="60" rx="14" fill="url(#card)" stroke="#3c3e44"/><rect x="1" y="1" width="188" height="2" rx="1" fill="#4a4d54"/><circle cx="26" cy="30" r="9" fill="#e9eaec"/><text x="46" y="27" fill="#e9eaec" font-size="15" font-weight="600">User request</text><text x="46" y="45" fill="#a4a7ad" font-size="12">“refund my order”</text></g>
+        <g transform="translate(300 120)"><rect x="4" y="6" width="196" height="64" rx="14" fill="#0e0f11" opacity=".6"/><rect width="196" height="64" rx="14" fill="url(#card)" stroke="#3c3e44"/><rect x="1" y="1" width="194" height="2" rx="1" fill="#4a4d54"/><rect x="14" y="18" width="28" height="28" rx="7" fill="url(#hot)"/><text x="54" y="29" fill="#e9eaec" font-size="15" font-weight="600">LLM planner</text><text x="54" y="47" fill="#a4a7ad" font-size="12">proposes tool calls</text></g>
+        <g transform="translate(36 206)"><rect x="4" y="6" width="210" height="64" rx="14" fill="#0e0f11" opacity=".6"/><rect width="210" height="64" rx="14" fill="#2a1a12" stroke="#ff4f00"/><path d="M28 16 l14 6 v10 c0 9 -6 15 -14 18 c-8 -3 -14 -9 -14 -18 v-10z" fill="url(#hot)"/><text x="56" y="29" fill="#ffe2d2" font-size="15" font-weight="600">Policy guard</text><text x="56" y="47" fill="#ffb48d" font-size="12">rules decide, not the LLM</text></g>
+        <g transform="translate(300 288)"><rect x="4" y="6" width="196" height="64" rx="14" fill="#0e0f11" opacity=".6"/><rect width="196" height="64" rx="14" fill="url(#card)" stroke="#3c3e44"/><rect x="1" y="1" width="194" height="2" rx="1" fill="#4a4d54"/><g fill="#e9eaec"><rect x="14" y="20" width="10" height="10" rx="2"/><rect x="28" y="20" width="10" height="10" rx="2"/><rect x="14" y="34" width="10" height="10" rx="2"/><rect x="28" y="34" width="10" height="10" rx="2" fill="#ff4f00"/></g><text x="54" y="29" fill="#e9eaec" font-size="15" font-weight="600">Tools via MCP</text><text x="54" y="47" fill="#a4a7ad" font-size="12">orders, refunds, search</text></g>
+        <g transform="translate(36 340)"><rect x="4" y="6" width="210" height="60" rx="14" fill="#0e0f11" opacity=".6"/><rect width="210" height="60" rx="14" fill="url(#card)" stroke="#3c3e44"/><circle cx="28" cy="24" r="7" fill="#e9eaec"/><path d="M16 44 c2-8 22-8 24 0" fill="#e9eaec"/><text x="54" y="27" fill="#e9eaec" font-size="15" font-weight="600">Human approval</text><text x="54" y="45" fill="#a4a7ad" font-size="12">for risky actions</text></g>
+        <path d="M246 370 H300" stroke="#5a5d64" stroke-width="2" stroke-dasharray="4 5"/>
+        <g transform="translate(300 380)"><rect width="196" height="34" rx="17" fill="#0e0f11" stroke="#3c3e44"/><circle cx="20" cy="17" r="5" fill="#3ddc84"/><text x="34" y="22" fill="#c9cbd0" font-size="12">tested and evaluated in CI</text></g>
+      </g>
+    </svg>
+    <p>How my agent projects are built: the LLM proposes, rules decide, people approve.</p>
+  </figure>
+</div></header>
+
+<style>
+#about .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,64px)}
+#about p{margin:0 0 14px;color:#cfd1d5}
+.edu{display:grid;gap:12px}
+.edu div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--panel)}
+.edu b{display:block}
+.edu span{color:var(--mute);font-size:14px}
+@media(max-width:800px){#about .grid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about" style="background:#18191c"><div class="wrap grid">
+  <div><h2>About me</h2>
+    <div class="edu" style="margin-top:22px">
+      <div><b>M.Sc. Business Intelligence and Data Science</b><span>ISM International School of Management, Dortmund · Sep 2025 – Aug 2027 (expected)</span></div>
+      <div><b>Erasmus semester</b><span>Corvinus University of Budapest, Hungary</span></div>
+      <div><b>B.E. Electronics and Telecommunication Engineering</b><span>D. Y. Patil College of Engineering &amp; Technology, Kolhapur, India · 2021 – 2025</span></div>
+    </div>
+  </div>
+  <div>
+    <p>I'm an M.Sc. student in Business Intelligence and Data Science at ISM Dortmund, with a bachelor's in Electronics and Telecommunication Engineering. My focus is applied AI: LLM agents that use tools, retrieval-augmented generation, and the evaluation and testing that make these systems safe to use.</p>
+    <p>I like to prove things with numbers. Each project compares against a baseline, runs its tests in CI and lists its limits openly in the README. Before AI, I worked with data: machine-learning models and Power BI dashboards as a data science intern, sensor-data analysis for my industry thesis, and React front ends as a project intern.</p>
+    <p>I'm looking for my mandatory 6-month internship in Germany from January 2027, or a working-student role. Languages: English (professional), German (A2), Marathi (native).</p>
+  </div>
+</div></section>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 28px}
+.filters button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mute);font:inherit;font-size:15px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}
+.p{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.p.big{grid-column:span 2}
+@media(max-width:820px){.p.big{grid-column:auto}}
+.p .cat{font-size:13px;color:var(--acc2)}
+.p h3{font-size:22px}
+.p .tag{color:var(--mute);font-size:14px;margin-top:-6px}
+.wwh{display:grid;gap:8px;margin:0}
+.wwh div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px}
+.wwh dt{font-weight:600;color:var(--ink);font-size:14px;padding-top:1px}
+.wwh dd{margin:0;color:#c9cbd0;font-size:15px}
+.bars{display:grid;gap:8px;padding:12px 14px;border-radius:12px;background:#151619}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:10px;align-items:center;font-size:13px;color:var(--mute)}
+.bar .t{grid-column:1/-1;margin-bottom:-4px}
+.bar .tr{height:10px;border-radius:5px;background:#2a2c31;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:5px;background:#6b6e75}
+.bar.on .tr i{background:var(--acc)}
+.bar b{color:var(--ink);font-weight:600;text-align:right;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:99px;background:#26272b;color:#d9dbdf}
+.chips.res span{background:#2a1a12;color:#ffc7a8}
+.p .links{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.p .links a{color:var(--acc2);text-decoration:none;font-weight:500;font-size:15px;min-height:28px}
+.p .links a:hover{text-decoration:underline}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="lead">Each project in three lines: why it exists, what I built with the measured result, and how it works. Code and live demos are linked.</p>
+  <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="plist" id="plist"></div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0;margin-top:28px;border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 30px 28px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.job .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+.job h3{font-size:20px}
+.job .d{color:var(--mute);font-size:14px}
+.job .o{color:var(--acc2);font-size:15px;margin:2px 0 8px}
+.job ul{margin:0;padding-left:18px;color:#c9cbd0}
+.job li{margin:3px 0}
+</style>
+<section class="band" id="experience" style="background:#18191c"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px;margin-top:28px}
+.sk div{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--panel)}
+.sk h3{font-size:17px;margin-bottom:10px}
+.cert{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cert b{margin-right:6px}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+  <div class="cert chips"><b>IBM Professional Certificates (Coursera):</b><span>AI Engineering</span><span>Generative AI Engineering</span><span>Data Science</span><span>Data Analyst</span></div>
+</div></section>
+
+<style>
+#contact{background:var(--acc);color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+#contact h2{font-size:clamp(32px,5vw,56px)}
+#contact p{margin:12px 0 0;max-width:40em;color:#fff3ec}
+.cbox{background:#141517;color:var(--ink);border-radius:18px;padding:20px;display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.row span{color:var(--mute);font-size:14px}
+.row a{font-weight:500;overflow-wrap:anywhere}
+#copy{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;cursor:pointer}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between}
+@media(max-width:800px){#contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact"><div class="wrap">
+  <div><h2>Let's work together</h2>
+    <p>I'm looking for an AI/ML internship in Germany from January 2027 (6 months, full-time) or a working-student role. I already hold a German residence permit, so no visa sponsorship is needed. Write to me for my CV or a short call.</p></div>
+  <div class="cbox">
+    <div class="row"><div><span>Email</span><br><a href="mailto:rushipatil1318@gmail.com?subject=Internship%20opportunity">rushipatil1318@gmail.com</a></div><button id="copy" type="button">Copy email</button></div>
+    <div class="row"><div><span>LinkedIn</span><br><a href="https://www.linkedin.com/in/rushikesh-patil-3b837a230">linkedin.com/in/rushikesh-patil-3b837a230</a></div></div>
+    <div class="row"><div><span>GitHub</span><br><a href="https://github.com/rushipatil1318-boop">github.com/rushipatil1318-boop</a></div></div>
+    <div class="row"><div><span>Location</span><br>Dortmund, Germany · open to relocation</div></div>
+  </div>
+</div></section>
+<footer><span>© 2026 Rushikesh Sanjay Patil</span><span>Built with HTML and CSS · <a href="#top">Back to top</a></span></footer>
+
+<script>
+{
+const GH="https://github.com/rushipatil1318-boop", AZ=".niceriver-866a1129.swedencentral.azurecontainerapps.io/";
+const P=[
+ {k:"agent",big:1,t:"AgentDesk",s:"Governed tool-using support agent",
+  why:"LLM agents that can issue refunds may act on bad or injected requests. Support teams need automation with control and an audit trail.",
+  what:"An agent service for order questions, policy search and refunds. The LLM proposes tool calls (max 6 steps), a Python policy guard enforces ownership, refund window, duplicate checks and a 50 EUR auto-limit, and larger refunds go to a human approval queue.",
+  how:"Scenario evaluation harness over 27 scenarios, guardrail on vs off; 76 pytest tests in GitHub Actions; JWT roles, rate limiting, prompt-injection blocking, PII-redacted traces, Prometheus p50/p95 latency and a read-only MCP server; Docker on Azure.",
+  bars:[["Task success, guardrail on",100,"100%",1],["Task success, guardrail off",52,"52%"]],
+  res:["Unsafe actions 0 vs 13","Data leaks 0 vs 3","Policy search Recall@3 92%"],
+  tech:"Python, FastAPI, MCP, SQLite, JWT, Docker, GitHub Actions, pytest",
+  links:[[GH+"/agentdesk","Code"],["https://agentdesk-demo"+AZ+"docs","Live demo"]]},
+ {k:"quality",big:1,t:"QualityLens",s:"AI-assisted test generation and change-risk scoring",
+  why:"Code coverage alone doesn't show which changes are risky. Many bugs pass the existing tests and reach review unnoticed.",
+  what:"A tool that maps each Git change to the affected functions and tests, generates pytest tests that are kept only if they run, and scores change risk 0–100 with an HTML report. Benchmarked on 93 labelled changes in two libraries.",
+  how:"AST and a NetworkX call graph for change impact, a custom pytest plugin for per-test coverage, rule-based and LLM test generation (IBM Granite), mutation testing and base-vs-head behaviour diffs; ships as a CLI, pytest plugin and GitHub Action.",
+  bars:[["ROC-AUC, QualityLens risk score",97,"0.97",1],["ROC-AUC, code coverage alone",56,"0.56"]],
+  res:["38 of 41 hidden bugs flagged","Coverage 76% → 99%","Mutation score 40% → 86%"],
+  tech:"Python, pytest, AST, NetworkX, scikit-learn, mutation testing, IBM Granite, GitHub Actions",
+  links:[[GH+"/qualitylens","Code"]]},
+ {k:"agent",t:"LogTriage Agent",s:"Test-log analysis and defect triage",
+  why:"Engineers lose time reading long failing test logs and searching for similar past defects.",
+  what:"A LangGraph agent that extracts failure signatures from modem test logs, proposes a fault class, links failures to past defects and verifies every cited log line.",
+  how:"Filters known benign errors using passing runs, finds related defects with TF-IDF, exposes 4 MCP tools, and sends reports that fail verification after one retry to a human.",
+  bars:[["Fault-class accuracy, 150 hard runs",80,"80%",1],["Valid citations",100,"100%"]],
+  res:["Macro F1 0.74"],
+  tech:"Python, LangGraph, MCP, scikit-learn, FastAPI, Streamlit",
+  links:[[GH+"/logtriage-agent","Code"],["https://logtriage-demo"+AZ,"Live demo"]]},
+ {k:"llm",t:"AegisRAG",s:"AI governance copilot",
+  why:"The EU AI Act and NIST AI RMF are long, and a plain chatbot may invent answers. Governance teams need answers they can trace.",
+  what:"A RAG assistant over 16 reference notes with cited answers, low-confidence withholding and PII redaction.",
+  how:"Hybrid retrieval with BM25 and LSA (TF-IDF, TruncatedSVD), reranked by topic and article matches; FastAPI, Streamlit, Docker on Azure.",
+  bars:[["Recall@5, 10 labelled questions",100,"1.00",1],["MRR",95,"0.95",1]],
+  res:["16 of 16 tests pass"],
+  tech:"Python, scikit-learn, FastAPI, Streamlit, Docker",
+  links:[[GH+"/aegisrag-ai-governance-copilot","Code"],["https://aegisrag-demo"+AZ,"Live demo"]]},
+ {k:"llm",t:"QueryForgeSQL",s:"Safe text-to-SQL · in progress",
+  why:"Business users can't write SQL, and SQL written by an LLM can be wrong or unsafe for the database.",
+  what:"A pipeline that allows only one read-only query, runs it in a sandboxed SQLite worker with time, memory and output limits, and repairs failed queries up to two times. Evaluation on BIRD is next.",
+  how:"Schema linking by lexical match and foreign keys, SQLGlot validation, execution errors fed back to the model.",
+  tech:"Python, SQLGlot, SQLite, unittest",
+  links:[[GH+"/QueryForgeSQL-Execution-Guided-Text-to-SQL","Code"],["https://queryforgesql-demo"+AZ,"Scripted demo"]]},
+ {k:"llm",t:"TinyForgeLM",s:"GPT-style model from scratch · in progress",
+  why:"To understand how language models work inside, beyond calling APIs.",
+  what:"A byte-level BPE tokenizer and a small decoder-only Transformer trained on TinyStories; a resumed run matches an uninterrupted run exactly.",
+  how:"Causal multi-head attention, AdamW next-token training, checkpoints of model, optimizer and random states, top-k sampling.",
+  res:["59,072 parameters","Validation loss 6.24 → 5.35","25 tests pass"],
+  tech:"Python, PyTorch, unittest",
+  links:[[GH+"/TinyForgeLM-A-Small-GPT-Style-Language-Model-Built-from-Scratch-in-PyTorch","Code"],["https://tinyforgelm-demo"+AZ,"Research report"]]},
+ {k:"quality",t:"EU AI Act Compliance Checker",s:"Risk screening prototype",
+  why:"Teams need a quick first check of an AI system's risk level and duties before the legal review.",
+  what:"A Streamlit questionnaire and rule engine for prohibited, high, limited and minimal risk, with provider and deployer obligations and downloadable reports.",
+  how:"Triggers from Articles 5, 6 and 50 and Annexes I and III as rules; pytest cases; an optional IBM Granite adapter explains the result.",
+  res:["25 real-world-style test cases"],
+  tech:"Python, Streamlit, pytest, IBM watsonx.ai",
+  links:[[GH+"/Eu-ai-act-compliance-checker","Code"],["https://eu-ai-act-checker"+AZ,"Live demo"]]},
+ {k:"ml",t:"NeuroOCR",s:"Handwritten digits with a NumPy CNN",
+  why:"To learn how a CNN works from first principles, and to read digits safely, with unsure cases sent to a person.",
+  what:"A CNN written from scratch in NumPy, compared with logistic regression on 270 held-out digit images; a 0.85 confidence threshold keeps 96.3% of images.",
+  how:"Convolution, ReLU, max pooling and back-propagation by hand; Adam and L2; Streamlit demo with saliency maps and a model card.",
+  bars:[["NumPy CNN accuracy",99.63,"99.63%",1],["Logistic regression",97.41,"97.41%"]],
+  tech:"Python, NumPy, scikit-learn, Streamlit",
+  links:[[GH+"/neuroocr-handwritten-digit-recognition","Code"],["https://neuroocr-demo"+AZ,"Live demo"]]},
+ {k:"ml",t:"Satellite Land Classification",s:"CNN vs CNN-ViT",
+  why:"Classifying land use from satellite images by hand is slow.",
+  what:"Four architectures compared (Keras and PyTorch CNNs, a hybrid CNN-ViT) on a 480-image demo subset.",
+  how:"Every model evaluated on the same 72-image held-out test set in executed notebooks.",
+  res:["Best model 93.06% test accuracy"],
+  tech:"Python, PyTorch, Keras, Vision Transformer",
+  links:[[GH+"/satellite-land-classification-cnn-vit","Code"]]},
+ {k:"data",t:"US GDP Forecasting",s:"Real-world data",
+  why:"Can classical models forecast US growth as well as an official institution?",
+  what:"US real GDP growth 1961–2025 (World Bank data), compared with IMF World Economic Outlook projections.",
+  how:"ARIMA, Holt-Winters, moving averages and forecast combinations, each tested with rolling-origin backtests.",
+  res:["11 models compared"],
+  tech:"Python, pandas, NumPy, Matplotlib",
+  links:[[GH+"/USA-GDP-Forecasting-","Code"]]},
+ {k:"data",t:"German CPI Forecasting",s:"Real-world data",
+  why:"Inflation drives prices, wages and interest rates. Which model type forecasts it best?",
+  what:"SARIMA, ETS, Prophet and an LSTM for German inflation, compared with Bundesbank and IMF projections.",
+  how:"Classical statistical models, Prophet and an LSTM network in Python.",
+  tech:"Python, pandas, SARIMA, ETS, Prophet, LSTM",
+  links:[[GH,"GitHub"]]},
+ {k:"data",t:"UPS Germany HR Analytics",s:"Group project",
+  why:"HR needed to understand employee groups and the factors behind an HR outcome, in a form non-technical people can use.",
+  what:"Employee segments with K-Means and an XGBoost model explained with SHAP for HR stakeholders.",
+  how:"HR data prepared into an analysis-ready dataset, then clustering, XGBoost and SHAP explanations.",
+  tech:"Python, pandas, scikit-learn, XGBoost, SHAP",
+  links:[[GH,"GitHub"]]}
+];
+const sp=x=>x.split(/, (?![^(]*\))/);
+const CAT={all:"All projects",agent:"Agentic AI",quality:"AI quality &amp; governance",llm:"LLMs & RAG",ml:"ML & vision",data:"Data & forecasting"};
+const bar=b=>`<div class="bar${b[3]?" on":""}"><span class="t">${b[0]}</span><span class="tr"><i style="width:${b[1]}%"></i></span><b>${b[2]}</b></div>`;
+const card=p=>`<article class="p${p.big?" big":""}" data-k="${p.k}">
+ <span class="cat">${CAT[p.k]}</span><h3>${p.t}</h3><div class="tag">${p.s}</div>
+ <dl class="wwh"><div><dt>Why</dt><dd>${p.why}</dd></div><div><dt>What</dt><dd>${p.what}</dd></div><div><dt>How</dt><dd>${p.how}</dd></div></dl>
+ ${p.bars?`<div class="bars">${p.bars.map(bar).join("")}</div>`:""}
+ ${p.res?`<div class="chips res">${p.res.map(r=>`<span>${r}</span>`).join("")}</div>`:""}
+ <div class="chips">${sp(p.tech).map(x=>`<span>${x}</span>`).join("")}</div>
+ <div class="links">${p.links.map(l=>`<a href="${l[0]}">${l[1]} ↗</a>`).join("")}</div></article>`;
+const list=document.getElementById("plist"), fl=document.getElementById("filters");
+let cur="all";
+try{cur=localStorage.getItem("rp-filter")||"all"}catch(e){}
+if(!CAT[cur])cur="all";
+const draw=()=>{
+  fl.innerHTML=Object.keys(CAT).map(k=>`<button type="button" id="f-${k}" data-k="${k}" aria-pressed="${k===cur}">${CAT[k]}</button>`).join("");
+  list.innerHTML=P.filter(p=>cur==="all"||p.k===cur).map(card).join("");
+};
+fl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;try{localStorage.setItem("rp-filter",cur)}catch(x){}draw()});
+draw();
+
+const J=[
+ ["Data Science Intern","Techyantriki Solutions Pvt Ltd · Pune, India (Remote)","Jan 2026 – Jul 2026",
+  ["Collected and cleaned project data in Python (pandas, NumPy) and prepared it for analysis and machine learning.","Performed exploratory data analysis to find patterns, correlations and outliers.","Built and evaluated machine learning models in Python, including classification and clustering models.","Presented the findings to stakeholders with visualisations and dashboards in Power BI and Tableau."]],
+ ["Bachelor Thesis Student","Menon and Menon Ltd · Kolhapur, India","Jul 2024 – Apr 2025",
+  ["Cleaned and analysed machine-monitoring sensor data from an industrial manufacturer in Python for an industry-based bachelor's thesis.","Created Power BI dashboards to communicate the findings on machine behaviour to the company."]],
+ ["Project Intern","The Zanvar Group of Industries · Kolhapur, India","Jan 2024 – Mar 2025",
+  ["Developed web application features in JavaScript and React.","Integrated REST APIs between the front end and back-end services."]]
+];
+document.getElementById("tl").innerHTML=J.map(j=>`<div class="job"><div class="h"><h3>${j[0]}</h3><span class="d">${j[2]}</span></div><div class="o">${j[1]}</div><ul>${j[3].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+
+const S=[
+ ["Agentic AI and LLMs","LLM agents, tool calling, MCP, LangGraph, guardrails, human-in-the-loop approval, prompt-injection defence, OpenAI-compatible APIs, IBM watsonx.ai (Granite)"],
+ ["RAG and retrieval","Hybrid retrieval (BM25 + LSA), TF-IDF, reranking, source citations, schema retrieval for text-to-SQL"],
+ ["AI testing and evaluation","Scenario-based agent evaluation, regression testing in CI, pytest, mutation testing, change-impact analysis, ROC-AUC, F1, Recall@k, MRR"],
+ ["Machine learning","PyTorch, scikit-learn, Keras, NumPy, CNNs, Transformers, XGBoost, SHAP, K-Means, time-series forecasting (SARIMA, ETS, Prophet, LSTM)"],
+ ["Engineering and cloud","Python, SQL, JavaScript (React), FastAPI, REST APIs, Streamlit, Docker, Microsoft Azure, Git, GitHub Actions, Prometheus"],
+ ["Data and BI","pandas, NumPy, exploratory data analysis, Power BI, Tableau, SQLite, Matplotlib"]
+];
+document.getElementById("sk").innerHTML=S.map(s=>`<div><h3>${s[0]}</h3><div class="chips">${sp(s[1]).map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+
+const cp=document.getElementById("copy");
+cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("rushipatil1318@gmail.com");cp.textContent="Copied"}catch(e){cp.textContent="Select the address to copy"}setTimeout(()=>cp.textContent="Copy email",2200)});
+}
+</script>
+</body>
+</html>
