@@ -158,6 +158,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inlin
 .job{position:relative;padding:0 0 30px 28px}
 .job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
 .job .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+.lead2{margin:8px 0 6px;color:#cfd1d5;font-style:italic}.lim{margin:12px 0 0;padding:10px 12px;border-left:3px solid var(--acc);background:#1b1c1f;color:#c9cbd0;font-size:14px;border-radius:0 8px 8px 0}.lim b{color:var(--ink)}
 .job h3{font-size:20px}
 .job .d{color:var(--mute);font-size:14px}
 .job .o{color:var(--acc2);font-size:15px;margin:2px 0 8px}
@@ -217,6 +218,7 @@ const P=[
   how:"I tested it on 27 scenarios with the guardrail on and off; 76 pytest tests in GitHub Actions; JWT roles, rate limiting, prompt-injection blocking, PII-redacted traces, Prometheus p50/p95 latency and a read-only MCP server; Docker on Azure.",
   bars:[["Task success, guardrail on",100,"100%",1],["Task success, guardrail off",52,"52%"]],
   res:["Unsafe actions 0 vs 13","Data leaks 0 vs 3","Policy search Recall@3 92%"],
+  lim:"The 27 scenarios and the data are ones I created, so 100% means it passes my own tests. It is not a claim about a live production system.",
   tech:"Python, FastAPI, MCP, SQLite, JWT, Docker, GitHub Actions, pytest",
   links:[[GH+"/agentdesk","Code"],["https://agentdesk-demo"+AZ+"docs","Live demo"]]},
  {k:"quality",big:1,t:"QualityLens",s:"AI-assisted test generation and change-risk scoring",
@@ -225,6 +227,7 @@ const P=[
   how:"AST and a NetworkX call graph for change impact, a custom pytest plugin for per-test coverage, rule-based and LLM test generation (IBM Granite), mutation testing and base-vs-head behaviour diffs; ships as a CLI, pytest plugin and GitHub Action.",
   bars:[["ROC-AUC, QualityLens risk score",97,"0.97",1],["ROC-AUC, code coverage alone",56,"0.56"]],
   res:["38 of 41 hidden bugs flagged","Coverage 76% → 99%","Mutation score 40% → 86%"],
+  lim:"93 labelled changes from two libraries is a small benchmark. Results may be different on other codebases.",
   tech:"Python, pytest, AST, NetworkX, scikit-learn, mutation testing, IBM Granite, GitHub Actions",
   links:[[GH+"/qualitylens","Code"]]},
  {k:"agent",t:"LogTriage Agent",s:"Test-log analysis and defect triage",
@@ -233,6 +236,7 @@ const P=[
   how:"Filters known benign errors using passing runs, finds related defects with TF-IDF, exposes 4 MCP tools, and sends reports that fail verification after one retry to a human.",
   bars:[["Fault-class accuracy, 150 hard runs",80,"80%",1],["Valid citations",100,"100%"]],
   res:["Macro F1 0.74"],
+  lim:"The 150 runs are synthetic. Real modem logs will be messier.",
   tech:"Python, LangGraph, MCP, scikit-learn, FastAPI, Streamlit",
   links:[[GH+"/logtriage-agent","Code"],["https://logtriage-demo"+AZ,"Live demo"]]},
  {k:"llm",t:"AegisRAG",s:"AI governance copilot",
@@ -241,12 +245,14 @@ const P=[
   how:"Hybrid retrieval with BM25 and LSA (TF-IDF, TruncatedSVD), reranked by topic and article matches; FastAPI, Streamlit, Docker on Azure.",
   bars:[["Recall@5, 10 labelled questions",100,"1.00",1],["MRR",95,"0.95",1]],
   res:["16 of 16 tests pass"],
+  lim:"Only 16 reference notes and 10 test questions. A perfect Recall@5 here mostly shows the test is small, not that retrieval is solved.",
   tech:"Python, scikit-learn, FastAPI, Streamlit, Docker",
   links:[[GH+"/aegisrag-ai-governance-copilot","Code"],["https://aegisrag-demo"+AZ,"Live demo"]]},
  {k:"llm",t:"QueryForgeSQL",s:"Safe text-to-SQL · in progress",
   why:"Most business users can't write SQL, and SQL written by an AI can be wrong or even dangerous for a database.",
   what:"A pipeline that allows only one read-only query, runs it in a sandboxed SQLite worker with time, memory and output limits, and repairs failed queries up to two times. Evaluation on BIRD is next.",
   how:"Schema linking by lexical match and foreign keys, SQLGlot validation, execution errors fed back to the model.",
+  lim:"Still in progress. The BIRD evaluation has not been run yet.",
   tech:"Python, SQLGlot, SQLite, unittest",
   links:[[GH+"/QueryForgeSQL-Execution-Guided-Text-to-SQL","Code"],["https://queryforgesql-demo"+AZ,"Scripted demo"]]},
  {k:"llm",t:"TinyForgeLM",s:"GPT-style model from scratch · in progress",
@@ -254,6 +260,7 @@ const P=[
   what:"A byte-level BPE tokenizer and a small decoder-only Transformer trained on TinyStories; a resumed run matches an uninterrupted run exactly.",
   how:"Causal multi-head attention, AdamW next-token training, checkpoints of model, optimizer and random states, top-k sampling.",
   res:["59,072 parameters","Validation loss 6.24 → 5.35","25 tests pass"],
+  lim:"A tiny model (59,072 parameters) built to learn how it works, not to write good text.",
   tech:"Python, PyTorch, unittest",
   links:[[GH+"/TinyForgeLM-A-Small-GPT-Style-Language-Model-Built-from-Scratch-in-PyTorch","Code"],["https://tinyforgelm-demo"+AZ,"Research report"]]},
  {k:"quality",t:"EU AI Act Compliance Checker",s:"Risk screening prototype",
@@ -261,6 +268,7 @@ const P=[
   what:"A Streamlit questionnaire and rule engine for prohibited, high, limited and minimal risk, with provider and deployer obligations and downloadable reports.",
   how:"Triggers from Articles 5, 6 and 50 and Annexes I and III as rules; pytest cases; an optional IBM Granite adapter explains the result.",
   res:["25 real-world-style test cases"],
+  lim:"A first screening tool with 25 test cases. It is not legal advice.",
   tech:"Python, Streamlit, pytest, IBM watsonx.ai",
   links:[[GH+"/Eu-ai-act-compliance-checker","Code"],["https://eu-ai-act-checker"+AZ,"Live demo"]]},
  {k:"ml",t:"NeuroOCR",s:"Handwritten digits with a NumPy CNN",
@@ -268,6 +276,7 @@ const P=[
   what:"A CNN written from scratch in NumPy, compared with logistic regression on 270 held-out digit images; a 0.85 confidence threshold keeps 96.3% of images.",
   how:"Convolution, ReLU, max pooling and back-propagation by hand; Adam and L2; Streamlit demo with saliency maps and a model card.",
   bars:[["NumPy CNN accuracy",99.63,"99.63%",1],["Logistic regression",97.41,"97.41%"]],
+  lim:"Digits only, tested on 270 held-out images.",
   tech:"Python, NumPy, scikit-learn, Streamlit",
   links:[[GH+"/neuroocr-handwritten-digit-recognition","Code"],["https://neuroocr-demo"+AZ,"Live demo"]]},
  {k:"ml",t:"Satellite Land Classification",s:"CNN vs CNN-ViT",
@@ -275,6 +284,7 @@ const P=[
   what:"Four architectures compared (Keras and PyTorch CNNs, a hybrid CNN-ViT) on a 480-image demo subset.",
   how:"Every model evaluated on the same 72-image held-out test set in executed notebooks.",
   res:["Best model 93.06% test accuracy"],
+  lim:"Small 480-image demo subset and a 72-image test set.",
   tech:"Python, PyTorch, Keras, Vision Transformer",
   links:[[GH+"/satellite-land-classification-cnn-vit","Code"]]},
  {k:"data",t:"US GDP Forecasting",s:"Real-world data",
@@ -302,7 +312,9 @@ const CAT={all:"All projects",agent:"Agentic AI",quality:"AI quality &amp; gover
 const bar=b=>`<div class="bar${b[3]?" on":""}"><span class="t">${b[0]}</span><span class="tr"><i style="width:${b[1]}%"></i></span><b>${b[2]}</b></div>`;
 const card=p=>`<article class="p${p.big?" big":""}" data-k="${p.k}">
  <span class="cat">${CAT[p.k]}</span><h3>${p.t}</h3><div class="tag">${p.s}</div>
- <dl class="wwh"><div><dt>Why</dt><dd>${p.why}</dd></div><div><dt>What</dt><dd>${p.what}</dd></div><div><dt>How</dt><dd>${p.how}</dd></div></dl>
+ ${p.big?`<dl class="wwh"><div><dt>Why</dt><dd>${p.why}</dd></div><div><dt>What</dt><dd>${p.what}</dd></div><div><dt>How</dt><dd>${p.how}</dd></div></dl>`
+  :`<p class="lead2">${p.why}</p><dl class="wwh"><div><dt>What</dt><dd>${p.what}</dd></div><div><dt>How</dt><dd>${p.how}</dd></div></dl>`}
+ ${p.lim?`<p class="lim"><b>Honest limits:</b> ${p.lim}</p>`:""}
  ${p.bars?`<div class="bars">${p.bars.map(bar).join("")}</div>`:""}
  ${p.res?`<div class="chips res">${p.res.map(r=>`<span>${r}</span>`).join("")}</div>`:""}
  <div class="chips">${sp(p.tech).map(x=>`<span>${x}</span>`).join("")}</div>
